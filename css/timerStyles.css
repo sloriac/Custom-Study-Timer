@@ -1,0 +1,16 @@
+.hidden-text {
+    display: none;
+}
+
+.error-mesagge {
+    color: red;
+}
+
+input.input-error {
+    border-color: red;
+}
+
+/* MUESTRA LOS CAMPOS REQUERIDOS */
+.label-requerido {
+    color: red;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Timer</title>
+
+    <!-- Importar google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <meta property="og:title" content="Custom Timer - Pomodoro App">
+    <meta property="og:description" content="Minimalist pomodoro timer for students and workers.">
+    <meta property="og:image" content="https://sloriac.github.io/Custom-Study-Timer/assets/preview.png">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="../css/mainStyles.css">
+    <link rel="stylesheet" href="../css/timerStyles.css">
+
+</head>
+<body>
+    <nav>
+        <h1>Custom Study Timer</h1>
+    </nav>
+    <section>
+        <h2>Pomodoro</h2>
+        <p>Basic Pomodoro (25 min work / 5 min rest - 4 sets)</p> 
+        <button type="button" id="pomodoro-start-button" class="boton">START</button>
+        
+        <h2>Customize your own timer!</h2>
+
+        <!--Work time-->
+        <div>
+            <label for="custom-work-minutes">Work Time</label>
+            <div>
+                <input type="number" min="1" id="custom-work-minutes" placeholder="25" aria-describedby="help-input-custom-work-minutes" required aria-required="true">
+                <span id="help-input-custom-work-minutes" class="hidden-text">Type the number of minutes for the work time of the timer</span>
+                <span id="work-error" class="hidden-text error-mesagge">This field is mandatory</span>
+            </div>
+        </div>
+
+        <!--Rest time-->
+        <div>
+            <label for="custom-rest-minutes">Rest Time</label>
+            <div>
+                <input type="number" min="1" id="custom-rest-minutes" placeholder="5" aria-describedby="help-input-custom-rest-minutes" required aria-required="true">
+                <span id="help-input-custom-rest-minutes" class="hidden-text">Type the number of minutes for the rest time of the timer</span>
+                <span id="rest-error" class="hidden-text error-mesagge">This field is mandatory</span>
+            </div>
+        </div>
+
+        <!--Sets-->
+        <div>
+            <label for="custom-sets">Sets</label>
+            <div>
+                <input type="number" min="1" id="custom-sets" placeholder="4" aria-describedby="help-input-custom-sets" required aria-required="true">
+                <span id="help-input-custom-sets" class="hidden-text">Type the number of sets for the timer</span>
+                <span id="sets-error" class="hidden-text error-mesagge">This field is mandatory</span>
+            </div>
+        </div>
+
+        <button type="button" id="start-custom-timer-button" class="boton">START</button>
+        <button type="button" id="pause-timer" class="boton">PAUSE</button>
+    </section>
+
+    
+</body>
+</html>
