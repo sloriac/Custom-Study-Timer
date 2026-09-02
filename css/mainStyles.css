@@ -1,0 +1,68 @@
+:root {
+    --azul: #164a98;
+    --celeste: #9cc8ff;
+    --naranja: #f05323;
+    --fuscia: #c81f66;
+    --rojo: #d2232a;
+    --verde: #4aa147;
+    --verdeOscuro: #00734a;
+    --ceslesteOscuro: #2b93d1;
+    --amarillo: #fff200;
+    --amarilloOscuro: #ffc63e;
+    --morado: #712c86;
+    --turquesa: #00928d;
+    --grisOscuro: #7c7b75;
+    --gris: #d2d2d2;
+    --borde-radio: 8px;
+    --negro: #1e1d1d;
+
+    font-family: 'Press Start 2P';
+}
+
+img {
+    max-width: 350px;
+    max-height: 350px;
+}
+
+.boton, 
+.boton:link,
+.boton:visited {
+    color: var(--negro);
+    text-decoration: none;
+    padding: 12px 25px;
+    background: var(--verdeOscuro);
+    border-radius: 5px;
+}
+.boton {
+    text-align: center;
+    transition: transform 0.15s ease, background 0.15s ease;
+}
+.boton:hover {
+    background: var(--naranja);
+    transform: translateY(-2px);
+}
+.boton:focus-visible {
+    outline: 3px solid var(--amarillo);
+    outline-offset: 2px;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    color: white;
+    background: var(--rojo);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.contenedor-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 650px;
+    text-align: center;
+    gap: 30px;
+}
